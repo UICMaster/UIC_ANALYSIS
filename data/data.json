@@ -10,7 +10,7 @@
       "wins": 287,
       "losses": 296,
       "winRate": 49.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7267.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7267.png"
     },
     {
       "playerId": "0002",
@@ -18,11 +18,11 @@
       "role": "JGL",
       "level": 1099,
       "tier": "MASTERI",
-      "lp": 242,
-      "wins": 391,
-      "losses": 381,
+      "lp": 240,
+      "wins": 392,
+      "losses": 382,
       "winRate": 50.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7244.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7244.png"
     },
     {
       "playerId": "0006",
@@ -34,7 +34,7 @@
       "wins": 702,
       "losses": 671,
       "winRate": 51.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6759.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6759.png"
     },
     {
       "playerId": "0004",
@@ -42,11 +42,11 @@
       "role": "BOT",
       "level": 773,
       "tier": "MASTERI",
-      "lp": 1057,
+      "lp": 1025,
       "wins": 196,
-      "losses": 169,
-      "winRate": 53.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6709.png"
+      "losses": 170,
+      "winRate": 53.6,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6709.png"
     },
     {
       "playerId": "0005",
@@ -58,7 +58,7 @@
       "wins": 255,
       "losses": 235,
       "winRate": 52,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4380.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4380.png"
     }
   ],
   "hydra": [
@@ -72,7 +72,7 @@
       "wins": 125,
       "losses": 111,
       "winRate": 53,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7244.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7244.png"
     },
     {
       "playerId": "0079",
@@ -84,7 +84,7 @@
       "wins": 195,
       "losses": 159,
       "winRate": 55.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/657.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/657.png"
     },
     {
       "playerId": "0080",
@@ -96,7 +96,7 @@
       "wins": 230,
       "losses": 208,
       "winRate": 52.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6629.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6629.png"
     },
     {
       "playerId": "0081",
@@ -108,7 +108,7 @@
       "wins": 361,
       "losses": 342,
       "winRate": 51.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4090.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4090.png"
     },
     {
       "playerId": "0076",
@@ -120,19 +120,19 @@
       "wins": 490,
       "losses": 490,
       "winRate": 50,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6850.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6850.png"
     },
     {
       "playerId": "0082",
       "name": "MakZkovich",
       "role": "COH",
-      "level": 548,
+      "level": 549,
       "tier": "MASTERI",
-      "lp": 1107,
-      "wins": 600,
-      "losses": 570,
-      "winRate": 51.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4096.png"
+      "lp": 1029,
+      "wins": 602,
+      "losses": 575,
+      "winRate": 51.1,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4096.png"
     }
   ],
   "ascend": [
@@ -142,11 +142,11 @@
       "role": "TOP",
       "level": 518,
       "tier": "MASTERI",
-      "lp": 1049,
-      "wins": 256,
-      "losses": 215,
-      "winRate": 54.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5992.png"
+      "lp": 1043,
+      "wins": 259,
+      "losses": 218,
+      "winRate": 54.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5992.png"
     },
     {
       "playerId": "9999",
@@ -158,7 +158,7 @@
       "wins": 286,
       "losses": 259,
       "winRate": 52.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3632.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3632.png"
     },
     {
       "playerId": "0088",
@@ -170,19 +170,19 @@
       "wins": 509,
       "losses": 452,
       "winRate": 53,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7323.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7323.png"
     },
     {
       "playerId": "0086",
       "name": "UIC xd2",
       "role": "BOT",
-      "level": 774,
+      "level": 775,
       "tier": "MASTERI",
-      "lp": 1376,
-      "wins": 297,
-      "losses": 263,
+      "lp": 1358,
+      "wins": 300,
+      "losses": 266,
       "winRate": 53,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/1455.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/1455.png"
     },
     {
       "playerId": "0087",
@@ -194,7 +194,7 @@
       "wins": 306,
       "losses": 270,
       "winRate": 53.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4419.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4419.png"
     },
     {
       "playerId": "0084",
@@ -206,7 +206,7 @@
       "wins": 846,
       "losses": 850,
       "winRate": 49.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/29.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
       "playerId": "0071",
@@ -218,7 +218,7 @@
       "wins": 480,
       "losses": 489,
       "winRate": 49.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/550.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/550.png"
     }
   ],
   "tempest": [
@@ -228,11 +228,11 @@
       "role": "TOP",
       "level": 1355,
       "tier": "EMERALDI",
-      "lp": 2,
-      "wins": 656,
+      "lp": 20,
+      "wins": 657,
       "losses": 666,
-      "winRate": 49.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4712.png"
+      "winRate": 49.7,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4712.png"
     },
     {
       "playerId": "0090",
@@ -244,19 +244,19 @@
       "wins": 119,
       "losses": 101,
       "winRate": 54.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4855.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4855.png"
     },
     {
       "playerId": "0091",
       "name": "UIC Levin2Go",
       "role": "MID",
-      "level": 1306,
-      "tier": "DIAMONDII",
-      "lp": 47,
-      "wins": 499,
-      "losses": 522,
-      "winRate": 48.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6934.png"
+      "level": 1307,
+      "tier": "DIAMONDIII",
+      "lp": 95,
+      "wins": 501,
+      "losses": 526,
+      "winRate": 48.8,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6934.png"
     },
     {
       "playerId": "0092",
@@ -268,19 +268,19 @@
       "wins": 202,
       "losses": 206,
       "winRate": 49.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7247.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7247.png"
     },
     {
       "playerId": "0093",
       "name": "UIC Phântox",
       "role": "SUP",
-      "level": 987,
-      "tier": "DIAMONDIII",
-      "lp": 83,
-      "wins": 229,
-      "losses": 218,
-      "winRate": 51.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7339.png"
+      "level": 988,
+      "tier": "DIAMONDII",
+      "lp": 6,
+      "wins": 231,
+      "losses": 219,
+      "winRate": 51.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7339.png"
     },
     {
       "playerId": "0036",
@@ -292,7 +292,7 @@
       "wins": 0,
       "losses": 0,
       "winRate": 0,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4561.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4561.png"
     }
   ],
   "dynasty": [
@@ -300,25 +300,25 @@
       "playerId": "0053",
       "name": "hi itskostas UIC",
       "role": "TOP",
-      "level": 220,
+      "level": 221,
       "tier": "MASTERI",
-      "lp": 1595,
-      "wins": 390,
+      "lp": 1711,
+      "wins": 394,
       "losses": 325,
-      "winRate": 54.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/15.png"
+      "winRate": 54.8,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/15.png"
     },
     {
       "playerId": "0056",
       "name": "UIC Vaugg",
       "role": "JGL",
-      "level": 557,
+      "level": 558,
       "tier": "MASTERI",
-      "lp": 618,
-      "wins": 845,
-      "losses": 841,
-      "winRate": 50.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7212.png"
+      "lp": 522,
+      "wins": 846,
+      "losses": 845,
+      "winRate": 50,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7212.png"
     },
     {
       "playerId": "0057",
@@ -330,19 +330,19 @@
       "wins": 883,
       "losses": 886,
       "winRate": 49.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7272.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7272.png"
     },
     {
       "playerId": "0058",
       "name": "UIC ATALANTA",
       "role": "BOT",
       "level": 455,
-      "tier": "DIAMONDI",
-      "lp": 75,
-      "wins": 498,
+      "tier": "MASTERI",
+      "lp": 61,
+      "wins": 501,
       "losses": 484,
-      "winRate": 50.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6934.png"
+      "winRate": 50.9,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6934.png"
     },
     {
       "playerId": "0059",
@@ -354,7 +354,7 @@
       "wins": 432,
       "losses": 415,
       "winRate": 51,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/775.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/775.png"
     },
     {
       "playerId": "0061",
@@ -366,7 +366,7 @@
       "wins": 57,
       "losses": 50,
       "winRate": 53.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6759.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6759.png"
     }
   ],
   "eclipse": [
@@ -376,11 +376,11 @@
       "role": "TOP",
       "level": 984,
       "tier": "EMERALDIV",
-      "lp": 61,
+      "lp": 40,
       "wins": 536,
-      "losses": 540,
+      "losses": 541,
       "winRate": 49.8,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4559.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4559.png"
     },
     {
       "playerId": "0009",
@@ -392,7 +392,7 @@
       "wins": 101,
       "losses": 96,
       "winRate": 51.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5982.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5982.png"
     },
     {
       "playerId": "0034",
@@ -404,19 +404,19 @@
       "wins": 181,
       "losses": 161,
       "winRate": 52.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7223.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7223.png"
     },
     {
       "playerId": "0011",
       "name": "UIC Pferdemilch",
       "role": "BOT",
       "level": 875,
-      "tier": "EMERALDIV",
-      "lp": 95,
-      "wins": 131,
-      "losses": 147,
-      "winRate": 47.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6582.png"
+      "tier": "EMERALDIII",
+      "lp": 10,
+      "wins": 134,
+      "losses": 149,
+      "winRate": 47.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6582.png"
     },
     {
       "playerId": "0008",
@@ -428,7 +428,7 @@
       "wins": 27,
       "losses": 34,
       "winRate": 44.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7011.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7011.png"
     }
   ],
   "vakuum": [
@@ -436,25 +436,25 @@
       "playerId": "0013",
       "name": "UIC VTennic",
       "role": "TOP",
-      "level": 507,
+      "level": 508,
       "tier": "DIAMONDI",
       "lp": 75,
       "wins": 55,
       "losses": 46,
       "winRate": 54.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6872.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6872.png"
     },
     {
       "playerId": "0016",
       "name": "UIC Inferno",
       "role": "JGL",
-      "level": 679,
+      "level": 680,
       "tier": "DIAMONDIII",
       "lp": 59,
       "wins": 155,
       "losses": 164,
       "winRate": 48.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7354.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7354.png"
     },
     {
       "playerId": "0015",
@@ -466,7 +466,7 @@
       "wins": 126,
       "losses": 134,
       "winRate": 48.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7216.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7216.png"
     },
     {
       "playerId": "0014",
@@ -478,19 +478,19 @@
       "wins": 206,
       "losses": 200,
       "winRate": 50.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3460.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3460.png"
     },
     {
       "playerId": "0017",
       "name": "UIC FirstBlo",
       "role": "SUP",
-      "level": 521,
+      "level": 522,
       "tier": "MASTERI",
       "lp": 20,
       "wins": 148,
       "losses": 123,
       "winRate": 54.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4655.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4655.png"
     },
     {
       "playerId": "0131",
@@ -502,7 +502,7 @@
       "wins": 592,
       "losses": 594,
       "winRate": 49.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7349.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7349.png"
     }
   ],
   "spark": [
@@ -516,19 +516,19 @@
       "wins": 276,
       "losses": 258,
       "winRate": 51.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/25.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/25.png"
     },
     {
       "playerId": "0019",
       "name": "UIC Kili",
       "role": "JGL",
       "level": 364,
-      "tier": "MASTERI",
-      "lp": 57,
+      "tier": "DIAMONDI",
+      "lp": 75,
       "wins": 229,
       "losses": 240,
       "winRate": 48.8,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/666.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/666.png"
     },
     {
       "playerId": "0020",
@@ -540,19 +540,19 @@
       "wins": 953,
       "losses": 944,
       "winRate": 50.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/657.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/657.png"
     },
     {
       "playerId": "0021",
       "name": "UIC BissiBoy",
       "role": "BOT",
       "level": 873,
-      "tier": "EMERALDII",
-      "lp": 23,
-      "wins": 566,
-      "losses": 597,
-      "winRate": 48.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7249.png"
+      "tier": "EMERALDIII",
+      "lp": 95,
+      "wins": 568,
+      "losses": 601,
+      "winRate": 48.6,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7249.png"
     },
     {
       "playerId": "0022",
@@ -564,7 +564,7 @@
       "wins": 273,
       "losses": 243,
       "winRate": 52.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4793.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4068.png"
     }
   ],
   "phoenix": [
@@ -574,11 +574,11 @@
       "role": "TOP",
       "level": 622,
       "tier": "MASTERI",
-      "lp": 673,
-      "wins": 577,
+      "lp": 701,
+      "wins": 578,
       "losses": 539,
       "winRate": 51.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6640.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6640.png"
     },
     {
       "playerId": "0026",
@@ -590,7 +590,7 @@
       "wins": 355,
       "losses": 336,
       "winRate": 51.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/585.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/585.png"
     },
     {
       "playerId": "0094",
@@ -602,7 +602,7 @@
       "wins": 346,
       "losses": 328,
       "winRate": 51.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/924.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/924.png"
     },
     {
       "playerId": "0028",
@@ -614,7 +614,7 @@
       "wins": 296,
       "losses": 257,
       "winRate": 53.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6943.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6943.png"
     },
     {
       "playerId": "0029",
@@ -622,11 +622,11 @@
       "role": "SUP",
       "level": 1042,
       "tier": "MASTERI",
-      "lp": 394,
-      "wins": 180,
+      "lp": 424,
+      "wins": 181,
       "losses": 169,
-      "winRate": 51.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6479.png"
+      "winRate": 51.7,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6479.png"
     },
     {
       "playerId": "0030",
@@ -638,7 +638,7 @@
       "wins": 262,
       "losses": 259,
       "winRate": 50.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7333.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7333.png"
     },
     {
       "playerId": "0031",
@@ -650,7 +650,7 @@
       "wins": 0,
       "losses": 0,
       "winRate": 0,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/917.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/917.png"
     }
   ],
   "cyber": [
@@ -660,11 +660,11 @@
       "role": "TOP",
       "level": 575,
       "tier": "EMERALDI",
-      "lp": 39,
-      "wins": 206,
-      "losses": 200,
-      "winRate": 50.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3157.png"
+      "lp": 16,
+      "wins": 207,
+      "losses": 202,
+      "winRate": 50.6,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3157.png"
     },
     {
       "playerId": "0033",
@@ -676,7 +676,7 @@
       "wins": 80,
       "losses": 77,
       "winRate": 51,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3840.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3840.png"
     },
     {
       "playerId": "0110",
@@ -688,7 +688,7 @@
       "wins": 188,
       "losses": 160,
       "winRate": 54,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6709.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6709.png"
     },
     {
       "playerId": "0035",
@@ -700,7 +700,7 @@
       "wins": 250,
       "losses": 220,
       "winRate": 53.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5726.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5726.png"
     },
     {
       "playerId": "0111",
@@ -712,7 +712,7 @@
       "wins": 59,
       "losses": 60,
       "winRate": 49.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4759.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4759.png"
     },
     {
       "playerId": "0112",
@@ -724,7 +724,7 @@
       "wins": 249,
       "losses": 227,
       "winRate": 52.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3020.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3020.png"
     },
     {
       "playerId": "0036",
@@ -736,7 +736,7 @@
       "wins": 0,
       "losses": 0,
       "winRate": 0,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4561.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4561.png"
     }
   ],
   "raiders": [
@@ -750,19 +750,19 @@
       "wins": 23,
       "losses": 17,
       "winRate": 57.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7144.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7144.png"
     },
     {
       "playerId": "0096",
       "name": "UIC SoulxEater",
       "role": "JGL",
-      "level": 692,
+      "level": 693,
       "tier": "DIAMONDIV",
       "lp": 60,
       "wins": 132,
       "losses": 108,
       "winRate": 55,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3607.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3607.png"
     },
     {
       "playerId": "0095",
@@ -774,7 +774,7 @@
       "wins": 313,
       "losses": 319,
       "winRate": 49.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5449.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5449.png"
     },
     {
       "playerId": "0097",
@@ -786,7 +786,7 @@
       "wins": 77,
       "losses": 69,
       "winRate": 52.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4545.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4545.png"
     },
     {
       "playerId": "0098",
@@ -798,7 +798,7 @@
       "wins": 185,
       "losses": 173,
       "winRate": 51.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7085.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7085.png"
     },
     {
       "playerId": "0099",
@@ -810,7 +810,7 @@
       "wins": 0,
       "losses": 0,
       "winRate": 0,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5714.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5714.png"
     }
   ],
   "nova": [
@@ -824,19 +824,19 @@
       "wins": 88,
       "losses": 80,
       "winRate": 52.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6022.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6022.png"
     },
     {
       "playerId": "0044",
       "name": "UIC Muh",
       "role": "TOP",
-      "level": 568,
+      "level": 569,
       "tier": "EMERALDIII",
-      "lp": 24,
+      "lp": 5,
       "wins": 248,
-      "losses": 230,
-      "winRate": 51.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6923.png"
+      "losses": 231,
+      "winRate": 51.8,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6923.png"
     },
     {
       "playerId": "0046",
@@ -848,7 +848,7 @@
       "wins": 105,
       "losses": 96,
       "winRate": 52.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5451.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5451.png"
     },
     {
       "playerId": "0047",
@@ -860,7 +860,7 @@
       "wins": 274,
       "losses": 256,
       "winRate": 51.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4379.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4379.png"
     },
     {
       "playerId": "0048",
@@ -872,7 +872,7 @@
       "wins": 615,
       "losses": 588,
       "winRate": 51.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/23.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/23.png"
     },
     {
       "playerId": "0042",
@@ -884,7 +884,7 @@
       "wins": 446,
       "losses": 452,
       "winRate": 49.7,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5914.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5914.png"
     },
     {
       "playerId": "0050",
@@ -892,11 +892,11 @@
       "role": "BOT",
       "level": 415,
       "tier": "MASTERI",
-      "lp": 1145,
-      "wins": 160,
-      "losses": 134,
-      "winRate": 54.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4661.png"
+      "lp": 1218,
+      "wins": 164,
+      "losses": 136,
+      "winRate": 54.7,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4661.png"
     },
     {
       "playerId": "0085",
@@ -904,11 +904,11 @@
       "role": "SUP",
       "level": 656,
       "tier": "DIAMONDI",
-      "lp": 42,
-      "wins": 200,
+      "lp": 95,
+      "wins": 202,
       "losses": 192,
-      "winRate": 51,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/4568.png"
+      "winRate": 51.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4568.png"
     },
     {
       "playerId": "0052",
@@ -920,7 +920,7 @@
       "wins": 216,
       "losses": 217,
       "winRate": 49.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7064.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7064.png"
     }
   ],
   "strawhats": [
@@ -928,13 +928,13 @@
       "playerId": "0063",
       "name": "UIC Simply",
       "role": "TOP",
-      "level": 471,
+      "level": 472,
       "tier": "PLATINUMIV",
       "lp": 18,
       "wins": 119,
       "losses": 138,
       "winRate": 46.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7332.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7244.png"
     },
     {
       "playerId": "0142",
@@ -942,11 +942,11 @@
       "role": "JGL",
       "level": 131,
       "tier": "EMERALDII",
-      "lp": 3,
-      "wins": 488,
+      "lp": 43,
+      "wins": 490,
       "losses": 503,
-      "winRate": 49.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/3166.png"
+      "winRate": 49.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3166.png"
     },
     {
       "playerId": "0143",
@@ -954,11 +954,11 @@
       "role": "MID",
       "level": 556,
       "tier": "EMERALDIV",
-      "lp": 9,
-      "wins": 442,
+      "lp": 28,
+      "wins": 443,
       "losses": 449,
-      "winRate": 49.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/29.png"
+      "winRate": 49.7,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
       "playerId": "0144",
@@ -970,7 +970,7 @@
       "wins": 302,
       "losses": 289,
       "winRate": 51.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7057.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7057.png"
     },
     {
       "playerId": "0062",
@@ -982,7 +982,7 @@
       "wins": 443,
       "losses": 442,
       "winRate": 50.1,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7239.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7239.png"
     }
   ],
   "dinonuggets": [
@@ -992,11 +992,11 @@
       "role": "TOP",
       "level": 472,
       "tier": "DIAMONDIV",
-      "lp": 79,
-      "wins": 195,
-      "losses": 188,
-      "winRate": 50.9,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/5259.png"
+      "lp": 52,
+      "wins": 198,
+      "losses": 192,
+      "winRate": 50.8,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5259.png"
     },
     {
       "playerId": "0101",
@@ -1008,7 +1008,7 @@
       "wins": 311,
       "losses": 294,
       "winRate": 51.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7028.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7028.png"
     },
     {
       "playerId": "0102",
@@ -1016,11 +1016,11 @@
       "role": "MID",
       "level": 322,
       "tier": "MASTERI",
-      "lp": 784,
+      "lp": 752,
       "wins": 193,
-      "losses": 175,
-      "winRate": 52.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/6806.png"
+      "losses": 176,
+      "winRate": 52.3,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6806.png"
     },
     {
       "playerId": "0103",
@@ -1032,19 +1032,19 @@
       "wins": 488,
       "losses": 476,
       "winRate": 50.6,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7300.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7300.png"
     },
     {
       "playerId": "0104",
       "name": "UIC Californium",
       "role": "SUP",
       "level": 981,
-      "tier": "DIAMONDIV",
-      "lp": 0,
+      "tier": "EMERALDI",
+      "lp": 29,
       "wins": 189,
-      "losses": 189,
-      "winRate": 50,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/profileicon/7351.png"
+      "losses": 191,
+      "winRate": 49.7,
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5461.png"
     }
   ]
 }
