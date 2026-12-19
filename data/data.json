@@ -104,10 +104,10 @@
       "role": "BOT",
       "level": 1739,
       "tier": "MASTERI",
-      "lp": 1040,
+      "lp": 1007,
       "wins": 370,
-      "losses": 347,
-      "winRate": 51.6,
+      "losses": 348,
+      "winRate": 51.5,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4090.png"
     },
     {
@@ -190,10 +190,10 @@
       "role": "SUP",
       "level": 785,
       "tier": "MASTERI",
-      "lp": 385,
-      "wins": 331,
+      "lp": 420,
+      "wins": 332,
       "losses": 298,
-      "winRate": 52.6,
+      "winRate": 52.7,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5187.png"
     },
     {
@@ -202,9 +202,9 @@
       "role": "JGL",
       "level": 1281,
       "tier": "MASTERI",
-      "lp": 643,
-      "wins": 902,
-      "losses": 900,
+      "lp": 639,
+      "wins": 904,
+      "losses": 902,
       "winRate": 50.1,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
@@ -212,12 +212,12 @@
       "playerId": "0071",
       "name": "UIC Qvy",
       "role": "COH",
-      "level": 833,
+      "level": 834,
       "tier": "EMERALDIII",
-      "lp": 53,
-      "wins": 489,
-      "losses": 499,
-      "winRate": 49.5,
+      "lp": 48,
+      "wins": 491,
+      "losses": 502,
+      "winRate": 49.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/550.png"
     }
   ],
@@ -574,8 +574,8 @@
       "role": "TOP",
       "level": 627,
       "tier": "MASTERI",
-      "lp": 721,
-      "wins": 604,
+      "lp": 749,
+      "wins": 605,
       "losses": 563,
       "winRate": 51.8,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6640.png"
@@ -610,10 +610,10 @@
       "role": "BOT",
       "level": 906,
       "tier": "MASTERI",
-      "lp": 936,
-      "wins": 304,
+      "lp": 963,
+      "wins": 305,
       "losses": 267,
-      "winRate": 53.2,
+      "winRate": 53.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6943.png"
     },
     {
@@ -720,10 +720,10 @@
       "role": "BOT",
       "level": 1430,
       "tier": "MASTERI",
-      "lp": 795,
-      "wins": 256,
+      "lp": 849,
+      "wins": 257,
       "losses": 232,
-      "winRate": 52.5,
+      "winRate": 52.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3020.png"
     },
     {
@@ -880,10 +880,10 @@
       "role": "BOT",
       "level": 889,
       "tier": "DIAMONDIV",
-      "lp": 40,
+      "lp": 19,
       "wins": 456,
-      "losses": 460,
-      "winRate": 49.8,
+      "losses": 461,
+      "winRate": 49.7,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5914.png"
     },
     {
