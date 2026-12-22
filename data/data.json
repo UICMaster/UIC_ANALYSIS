@@ -92,10 +92,10 @@
       "role": "MID",
       "level": 957,
       "tier": "MASTERI",
-      "lp": 853,
+      "lp": 821,
       "wins": 241,
-      "losses": 221,
-      "winRate": 52.2,
+      "losses": 222,
+      "winRate": 52.1,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5966.png"
     },
     {
@@ -128,10 +128,10 @@
       "role": "COH",
       "level": 555,
       "tier": "MASTERI",
-      "lp": 1220,
+      "lp": 1187,
       "wins": 641,
-      "losses": 607,
-      "winRate": 51.4,
+      "losses": 608,
+      "winRate": 51.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6784.png"
     }
   ],
@@ -202,9 +202,9 @@
       "role": "JGL",
       "level": 1286,
       "tier": "MASTERI",
-      "lp": 938,
+      "lp": 876,
       "wins": 931,
-      "losses": 919,
+      "losses": 921,
       "winRate": 50.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
@@ -226,12 +226,12 @@
       "playerId": "0089",
       "name": "UIC Ballas",
       "role": "TOP",
-      "level": 1359,
+      "level": 1360,
       "tier": "EMERALDII",
-      "lp": 12,
-      "wins": 677,
+      "lp": 31,
+      "wins": 678,
       "losses": 690,
-      "winRate": 49.5,
+      "winRate": 49.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3874.png"
     },
     {
@@ -953,11 +953,11 @@
       "name": "Missed Fortune",
       "role": "MID",
       "level": 560,
-      "tier": "EMERALDIV",
-      "lp": 91,
-      "wins": 460,
+      "tier": "EMERALDIII",
+      "lp": 48,
+      "wins": 463,
       "losses": 462,
-      "winRate": 49.9,
+      "winRate": 50.1,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
