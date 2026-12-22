@@ -18,10 +18,10 @@
       "role": "JGL",
       "level": 1104,
       "tier": "MASTERI",
-      "lp": 346,
+      "lp": 253,
       "wins": 416,
-      "losses": 403,
-      "winRate": 50.8,
+      "losses": 406,
+      "winRate": 50.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7244.png"
     },
     {
@@ -128,9 +128,9 @@
       "role": "COH",
       "level": 555,
       "tier": "MASTERI",
-      "lp": 1187,
+      "lp": 1154,
       "wins": 641,
-      "losses": 608,
+      "losses": 609,
       "winRate": 51.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6784.png"
     }
@@ -146,7 +146,7 @@
       "wins": 272,
       "losses": 238,
       "winRate": 53.3,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/1588.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/1597.png"
     },
     {
       "playerId": "9999",
@@ -214,10 +214,10 @@
       "role": "COH",
       "level": 837,
       "tier": "EMERALDIII",
-      "lp": 29,
-      "wins": 512,
+      "lp": 49,
+      "wins": 513,
       "losses": 522,
-      "winRate": 49.5,
+      "winRate": 49.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/550.png"
     }
   ],
@@ -228,11 +228,11 @@
       "role": "TOP",
       "level": 1360,
       "tier": "EMERALDII",
-      "lp": 8,
-      "wins": 679,
-      "losses": 692,
+      "lp": 6,
+      "wins": 680,
+      "losses": 693,
       "winRate": 49.5,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7356.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6624.png"
     },
     {
       "playerId": "0090",
@@ -286,7 +286,7 @@
       "playerId": "0036",
       "name": "Ryu Panda",
       "role": "MNG",
-      "level": 812,
+      "level": 813,
       "tier": "UNRANKED",
       "lp": 0,
       "wins": 0,
@@ -314,9 +314,9 @@
       "role": "JGL",
       "level": 563,
       "tier": "MASTERI",
-      "lp": 487,
+      "lp": 456,
       "wins": 879,
-      "losses": 878,
+      "losses": 879,
       "winRate": 50,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7212.png"
     },
@@ -496,11 +496,11 @@
       "playerId": "0131",
       "name": "Superior",
       "role": "MID",
-      "level": 1397,
+      "level": 1398,
       "tier": "EMERALDIII",
-      "lp": 77,
-      "wins": 598,
-      "losses": 604,
+      "lp": 92,
+      "wins": 601,
+      "losses": 606,
       "winRate": 49.8,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7349.png"
     }
@@ -560,9 +560,9 @@
       "role": "SUP",
       "level": 387,
       "tier": "MASTERI",
-      "lp": 711,
-      "wins": 281,
-      "losses": 250,
+      "lp": 707,
+      "wins": 282,
+      "losses": 251,
       "winRate": 52.9,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4068.png"
     }
@@ -574,9 +574,9 @@
       "role": "TOP",
       "level": 630,
       "tier": "MASTERI",
-      "lp": 570,
-      "wins": 614,
-      "losses": 580,
+      "lp": 565,
+      "wins": 615,
+      "losses": 581,
       "winRate": 51.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6640.png"
     },
@@ -610,10 +610,10 @@
       "role": "BOT",
       "level": 908,
       "tier": "MASTERI",
-      "lp": 1140,
+      "lp": 1107,
       "wins": 312,
-      "losses": 269,
-      "winRate": 53.7,
+      "losses": 270,
+      "winRate": 53.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6943.png"
     },
     {
@@ -622,10 +622,10 @@
       "role": "SUP",
       "level": 1044,
       "tier": "MASTERI",
-      "lp": 424,
+      "lp": 364,
       "wins": 185,
-      "losses": 173,
-      "winRate": 51.7,
+      "losses": 175,
+      "winRate": 51.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6479.png"
     },
     {
@@ -694,12 +694,12 @@
       "playerId": "0035",
       "name": "Pjure",
       "role": "BOT",
-      "level": 799,
+      "level": 800,
       "tier": "MASTERI",
-      "lp": 618,
-      "wins": 253,
-      "losses": 223,
-      "winRate": 53.2,
+      "lp": 615,
+      "wins": 254,
+      "losses": 224,
+      "winRate": 53.1,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5726.png"
     },
     {
@@ -730,7 +730,7 @@
       "playerId": "0036",
       "name": "Ryu Panda",
       "role": "MNG",
-      "level": 812,
+      "level": 813,
       "tier": "UNRANKED",
       "lp": 0,
       "wins": 0,
@@ -833,8 +833,8 @@
       "level": 572,
       "tier": "EMERALDIII",
       "lp": 87,
-      "wins": 263,
-      "losses": 244,
+      "wins": 264,
+      "losses": 245,
       "winRate": 51.9,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6923.png"
     },
@@ -856,10 +856,10 @@
       "role": "MID",
       "level": 676,
       "tier": "EMERALDIII",
-      "lp": 80,
-      "wins": 290,
-      "losses": 269,
-      "winRate": 51.9,
+      "lp": 74,
+      "wins": 292,
+      "losses": 272,
+      "winRate": 51.8,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4379.png"
     },
     {
@@ -892,9 +892,9 @@
       "role": "BOT",
       "level": 419,
       "tier": "MASTERI",
-      "lp": 1120,
-      "wins": 182,
-      "losses": 156,
+      "lp": 1115,
+      "wins": 183,
+      "losses": 157,
       "winRate": 53.8,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4661.png"
     },
@@ -934,7 +934,7 @@
       "wins": 133,
       "losses": 145,
       "winRate": 47.8,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7244.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/1628.png"
     },
     {
       "playerId": "0142",
@@ -952,12 +952,12 @@
       "playerId": "0143",
       "name": "Missed Fortune",
       "role": "MID",
-      "level": 560,
+      "level": 561,
       "tier": "EMERALDIII",
-      "lp": 48,
+      "lp": 6,
       "wins": 463,
-      "losses": 462,
-      "winRate": 50.1,
+      "losses": 464,
+      "winRate": 49.9,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
