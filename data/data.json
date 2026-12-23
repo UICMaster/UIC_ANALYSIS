@@ -190,10 +190,10 @@
       "role": "SUP",
       "level": 787,
       "tier": "MASTERI",
-      "lp": 370,
-      "wins": 336,
+      "lp": 475,
+      "wins": 339,
       "losses": 307,
-      "winRate": 52.3,
+      "winRate": 52.5,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/5187.png"
     },
     {
@@ -212,12 +212,12 @@
       "playerId": "0071",
       "name": "UIC Qvy",
       "role": "COH",
-      "level": 837,
-      "tier": "EMERALDIII",
-      "lp": 69,
-      "wins": 514,
-      "losses": 522,
-      "winRate": 49.6,
+      "level": 838,
+      "tier": "EMERALDII",
+      "lp": 28,
+      "wins": 517,
+      "losses": 523,
+      "winRate": 49.7,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/550.png"
     }
   ],
