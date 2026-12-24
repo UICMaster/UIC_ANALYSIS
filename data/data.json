@@ -200,12 +200,12 @@
       "playerId": "0084",
       "name": "UIC Xaverseltsam",
       "role": "JGL",
-      "level": 1286,
+      "level": 1287,
       "tier": "MASTERI",
-      "lp": 876,
-      "wins": 931,
-      "losses": 921,
-      "winRate": 50.3,
+      "lp": 1023,
+      "wins": 936,
+      "losses": 922,
+      "winRate": 50.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
@@ -228,10 +228,10 @@
       "role": "TOP",
       "level": 1362,
       "tier": "EMERALDIV",
-      "lp": 90,
+      "lp": 69,
       "wins": 686,
-      "losses": 704,
-      "winRate": 49.4,
+      "losses": 705,
+      "winRate": 49.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6624.png"
     },
     {
@@ -338,10 +338,10 @@
       "role": "BOT",
       "level": 468,
       "tier": "MASTERI",
-      "lp": 577,
+      "lp": 545,
       "wins": 579,
-      "losses": 550,
-      "winRate": 51.3,
+      "losses": 551,
+      "winRate": 51.2,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6934.png"
     },
     {
@@ -586,10 +586,10 @@
       "role": "JGL",
       "level": 846,
       "tier": "MASTERI",
-      "lp": 366,
+      "lp": 336,
       "wins": 362,
-      "losses": 348,
-      "winRate": 51,
+      "losses": 349,
+      "winRate": 50.9,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/585.png"
     },
     {
@@ -942,9 +942,9 @@
       "role": "JGL",
       "level": 143,
       "tier": "EMERALDI",
-      "lp": 85,
+      "lp": 63,
       "wins": 557,
-      "losses": 566,
+      "losses": 567,
       "winRate": 49.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3166.png"
     },
