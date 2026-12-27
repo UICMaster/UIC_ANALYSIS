@@ -80,10 +80,10 @@
       "role": "JGL",
       "level": 370,
       "tier": "MASTERI",
-      "lp": 231,
+      "lp": 201,
       "wins": 198,
-      "losses": 165,
-      "winRate": 54.5,
+      "losses": 166,
+      "winRate": 54.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/657.png"
     },
     {
@@ -114,10 +114,10 @@
       "playerId": "0076",
       "name": "UIC PeaPuffer",
       "role": "SUP",
-      "level": 792,
+      "level": 793,
       "tier": "MASTERI",
-      "lp": 676,
-      "wins": 523,
+      "lp": 704,
+      "wins": 524,
       "losses": 513,
       "winRate": 50.5,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3863.png"
@@ -132,7 +132,7 @@
       "wins": 654,
       "losses": 624,
       "winRate": 51.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/0.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/61.png"
     }
   ],
   "ascend": [
@@ -226,12 +226,12 @@
       "playerId": "0089",
       "name": "UIC Ballas",
       "role": "TOP",
-      "level": 1363,
+      "level": 1364,
       "tier": "EMERALDIII",
-      "lp": 37,
-      "wins": 699,
-      "losses": 714,
-      "winRate": 49.5,
+      "lp": 14,
+      "wins": 700,
+      "losses": 717,
+      "winRate": 49.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6624.png"
     },
     {
@@ -302,9 +302,9 @@
       "role": "TOP",
       "level": 224,
       "tier": "MASTERI",
-      "lp": 1417,
+      "lp": 1385,
       "wins": 410,
-      "losses": 353,
+      "losses": 354,
       "winRate": 53.7,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/15.png"
     },
@@ -511,11 +511,11 @@
       "name": "UIC SméagoI",
       "role": "TOP",
       "level": 1024,
-      "tier": "DIAMONDIII",
-      "lp": 18,
+      "tier": "DIAMONDIV",
+      "lp": 97,
       "wins": 280,
-      "losses": 263,
-      "winRate": 51.6,
+      "losses": 264,
+      "winRate": 51.5,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/25.png"
     },
     {
@@ -941,10 +941,10 @@
       "name": "UIC C0RRUS1N",
       "role": "JGL",
       "level": 145,
-      "tier": "EMERALDI",
-      "lp": 63,
-      "wins": 565,
-      "losses": 574,
+      "tier": "DIAMONDIV",
+      "lp": 0,
+      "wins": 569,
+      "losses": 578,
       "winRate": 49.6,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3166.png"
     },
@@ -1038,7 +1038,7 @@
       "playerId": "0104",
       "name": "UIC Californium",
       "role": "SUP",
-      "level": 985,
+      "level": 986,
       "tier": "DIAMONDIV",
       "lp": 0,
       "wins": 200,
