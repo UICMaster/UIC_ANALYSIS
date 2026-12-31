@@ -28,12 +28,12 @@
       "playerId": "0006",
       "name": "UIC Baumi",
       "role": "MID",
-      "level": 1160,
+      "level": 1161,
       "tier": "MASTERI",
-      "lp": 1809,
-      "wins": 741,
-      "losses": 695,
-      "winRate": 51.6,
+      "lp": 1599,
+      "wins": 743,
+      "losses": 703,
+      "winRate": 51.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6759.png"
     },
     {
@@ -104,10 +104,10 @@
       "role": "BOT",
       "level": 1742,
       "tier": "MASTERI",
-      "lp": 782,
-      "wins": 380,
+      "lp": 809,
+      "wins": 381,
       "losses": 365,
-      "winRate": 51,
+      "winRate": 51.1,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4090.png"
     },
     {
@@ -126,12 +126,12 @@
       "playerId": "0082",
       "name": "MakZkovich",
       "role": "COH",
-      "level": 561,
+      "level": 562,
       "tier": "MASTERI",
-      "lp": 1301,
-      "wins": 675,
-      "losses": 641,
-      "winRate": 51.3,
+      "lp": 1397,
+      "wins": 679,
+      "losses": 642,
+      "winRate": 51.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/61.png"
     }
   ],
@@ -200,12 +200,12 @@
       "playerId": "0084",
       "name": "UIC Xaverseltsam",
       "role": "JGL",
-      "level": 1288,
+      "level": 1289,
       "tier": "MASTERI",
-      "lp": 988,
-      "wins": 938,
-      "losses": 925,
-      "winRate": 50.3,
+      "lp": 1065,
+      "wins": 945,
+      "losses": 930,
+      "winRate": 50.4,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/29.png"
     },
     {
@@ -478,7 +478,7 @@
       "wins": 211,
       "losses": 208,
       "winRate": 50.4,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/3460.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4967.png"
     },
     {
       "playerId": "0017",
@@ -536,10 +536,10 @@
       "role": "MID",
       "level": 984,
       "tier": "MASTERI",
-      "lp": 236,
+      "lp": 205,
       "wins": 967,
-      "losses": 957,
-      "winRate": 50.3,
+      "losses": 958,
+      "winRate": 50.2,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/657.png"
     },
     {
@@ -572,12 +572,12 @@
       "playerId": "0025",
       "name": "UIC Kamo",
       "role": "TOP",
-      "level": 634,
+      "level": 635,
       "tier": "MASTERI",
-      "lp": 554,
-      "wins": 640,
+      "lp": 610,
+      "wins": 641,
       "losses": 604,
-      "winRate": 51.4,
+      "winRate": 51.5,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6640.png"
     },
     {
@@ -586,10 +586,10 @@
       "role": "JGL",
       "level": 848,
       "tier": "MASTERI",
-      "lp": 336,
+      "lp": 276,
       "wins": 373,
-      "losses": 361,
-      "winRate": 50.8,
+      "losses": 363,
+      "winRate": 50.7,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/585.png"
     },
     {
@@ -622,10 +622,10 @@
       "role": "SUP",
       "level": 1049,
       "tier": "MASTERI",
-      "lp": 334,
-      "wins": 196,
-      "losses": 188,
-      "winRate": 51,
+      "lp": 394,
+      "wins": 199,
+      "losses": 189,
+      "winRate": 51.3,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/6479.png"
     },
     {
@@ -854,12 +854,12 @@
       "playerId": "0047",
       "name": "UIC adedier",
       "role": "MID",
-      "level": 681,
-      "tier": "EMERALDIII",
-      "lp": 92,
-      "wins": 312,
-      "losses": 290,
-      "winRate": 51.8,
+      "level": 682,
+      "tier": "EMERALDII",
+      "lp": 5,
+      "wins": 316,
+      "losses": 293,
+      "winRate": 51.9,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/4379.png"
     },
     {
